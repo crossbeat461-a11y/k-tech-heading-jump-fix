@@ -8,9 +8,9 @@
 |---|---|
 | ID | `k-tech-heading-jump-fix` |
 | Name | Heading Jump Fix |
-| Author | K-Tech Studio |
+| Author | K-Tech Lab |
 | Repo | `crossbeat461-a11y/k-tech-heading-jump-fix` |
-| Version | 1.5.1 (stable) |
+| Version | 1.5.2 (stable) |
 
 ## README (community listing)
 

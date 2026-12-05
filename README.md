@@ -10,7 +10,7 @@
 
 ![Heading Jump Fix screenshot](./images/screenshot.png)
 
-K-Tech Studio plugin that **auto-corrects scroll position** after heading jumps from the Outline, Search, wikilinks, block references, or link panes — click or keyboard — in Live Preview and in Reading view.
+K-Tech Lab plugin that **auto-corrects scroll position** after heading jumps from the Outline, Search, wikilinks, block references, or link panes — click or keyboard — in Live Preview and in Reading view.
 
 ---
 
@@ -66,7 +66,7 @@ In Live Preview or Reading view, jumping to a heading from the Outline, Search, 
 
 ### Author
 
-K-Tech Studio
+K-Tech Lab
 
 ### Support
 
@@ -133,7 +133,7 @@ Live Preview やリーディングビューで、アウトライン、検索ヒ�
 
 ### 作者
 
-K-Tech Studio
+K-Tech Lab
 
 ### サポート
 

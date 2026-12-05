@@ -145,7 +145,7 @@ export class HeadingJumpFixSettingTab extends PluginSettingTab {
         items: [
           {
             name: "Buy Me a Coffee",
-            desc: "Support K-Tech Studio development.",
+            desc: "Support K-Tech Lab development.",
             action: () => {
               window.open(FUNDING_URL, "_blank");
             },
@@ -314,7 +314,7 @@ export class HeadingJumpFixSettingTab extends PluginSettingTab {
 
     new Setting(containerEl)
       .setName("Buy Me a Coffee")
-      .setDesc("Support K-Tech Studio development.")
+      .setDesc("Support K-Tech Lab development.")
       .addButton((button) =>
         button.setButtonText("Buy Me a Coffee").onClick(() => {
           window.open(FUNDING_URL, "_blank");

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.2 — 2026-12-05
+
+### Changed
+
+- Author display name: K-Tech Studio → **K-Tech Lab** (`manifest.json`, README, Support settings). No behavior changes.
+
 ## 1.5.1 — 2026-10-06
 
 ### Fixed
