@@ -8,6 +8,8 @@
 
 **[English](#readme-en)** · **[日本語](#readme-ja)**
 
+Website: [k-techlab.com/heading-jump-fix/](https://k-techlab.com/heading-jump-fix/)
+
 ![Heading Jump Fix screenshot](./images/screenshot.png)
 
 K-Tech Lab plugin that **auto-corrects scroll position** after heading jumps from the Outline, Search, wikilinks, block references, or link panes — click or keyboard — in Live Preview and in Reading view.
@@ -86,6 +88,8 @@ MIT
 
 <details open>
 <summary><strong>日本語</strong></summary>
+
+紹介ページ: [k-techlab.com/heading-jump-fix/](https://k-techlab.com/heading-jump-fix/)
 
 Live Preview やリーディングビューで、アウトライン、検索ヒット、`[[ノート#見出し]]` へジャンプしても、カーソルだけ動いて **スクロールが追従しない** ことがあります。分割表示でも起きやすいです。2 回目のクリック相当をプラグインが自動で行います。
 
