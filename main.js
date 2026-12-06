@@ -33,7 +33,7 @@ var import_obsidian7 = require("obsidian");
 var import_obsidian = require("obsidian");
 
 // src/constants.ts
-var FUNDING_URL = "https://buymeacoffee.com/k_tech_studio";
+var FUNDING_URL = "https://buymeacoffee.com/k_tech_lab";
 var PLUGIN_NAME = "Heading Jump Fix";
 
 // src/funding.ts

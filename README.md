@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/github/license/crossbeat461-a11y/k-tech-heading-jump-fix?style=for-the-badge)](LICENSE)
 [![Release](https://img.shields.io/github/actions/workflow/status/crossbeat461-a11y/k-tech-heading-jump-fix/release.yml?style=for-the-badge&label=Release)](https://github.com/crossbeat461-a11y/k-tech-heading-jump-fix/actions/workflows/release.yml)
 ![App 1.8.7+](https://img.shields.io/badge/App-1.8.7%2B-483699?style=for-the-badge)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_studio)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_lab)
 
 **[English](#readme-en)** · **[日本語](#readme-ja)**
 
@@ -72,7 +72,7 @@ K-Tech Lab
 
 ### Support
 
-[Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
+[Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab)
 
 ### Disclaimer (no warranty)
 
@@ -141,7 +141,7 @@ K-Tech Lab
 
 ### サポート
 
-[Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
+[Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab)
 
 ### 免責（無保証）
 
